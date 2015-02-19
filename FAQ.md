@@ -7,9 +7,9 @@ https://developer.chrome.com/extensions/tabCapture#method-capture
 
 Make sure that window you are trying to enable streaming for is focused.
 
-## Streamed video looks all wrong (it's tiny or has paddings), how to fix it?
+## Streamed video looks all wrong (it's tiny or has paddings), how can I fix this?
 
-Make sure that device window wasn't opened full screen (your OS may force that if your browser window is full screen). Window has to be in it's natural size.
+Make sure that device window wasn't opened full screen (your OS may force that if your browser window is full screen). Window has to be in its natural size.
 
 If you are still seeing black/gray paddings try adjusting device window and observing how streamed video changes.
 
