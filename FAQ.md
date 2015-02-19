@@ -17,12 +17,12 @@ If you are still seeing black/gray paddings try adjusting device window and obse
 
 Currently, inline styles (`element.style {}`, `style=""`) are not being synced ([#11](https://github.com/kdzwinel/EmulatedDeviceLab/issues/11)). Only changes in existing `<link>`ed styles and rules created with `New Style Rule` are being synced.
 
-## Why drag&drop, scrolling iframes, cmd + a and other complex interactions don't work on the device preview?
+## Why drag&drop, cmd + a, pinch gesture and other complex interactions don't work on the device preview?
 
 All events have to be passed from device preview to the actual window. Currently, only these events are passed:
 - **clicking**
 - **keyboard** events (keypress, keyup, keydown - including alt/cmd/shift key status)
-- vertical and horizontal **scrolling** of the `document.body`
+- vertical and horizontal **scrolling**
 
 ## Sometimes one of devices gets out of sync, why?
 
