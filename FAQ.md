@@ -22,6 +22,7 @@ Currently, inline styles (`element.style {}`, `style=""`) are not being synced (
 All events have to be passed from device preview to the actual window. Currently, only these events are passed:
 - **clicking**
 - **keyboard** events (keypress, keyup, keydown - including alt/cmd/shift key status)
+- **tap** event (touchstart, touchend, touchcancel)
 - vertical and horizontal **scrolling**
 
 ### Sometimes one of devices gets out of sync, why?
