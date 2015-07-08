@@ -1,6 +1,7 @@
 Extension runs out of the box using on the fly transpilation. For better performance, code can be transpiled offline:
 
 ## Copy all static files
+    mkdir bin/ bin/lib/
     cp -r css bin/css
     cp -r device-art bin/device-art
     cp -r fonts bin/fonts
@@ -23,7 +24,7 @@ For all HTML files
 
 have to be removed and
 
-    <script src="lib/loaders/background.js"></script>
+    <script src="lib/loaders/load-background.js"></script>
 
 has to be changed to
 
