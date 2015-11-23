@@ -19,16 +19,16 @@ Extension runs out of the box using on the fly transpilation. For better perform
 ## Fix &lt;script&gt;'s in the HTML files
 For all HTML files
 
-    <script src="es6-support/traceur.js"></script>
-    <script src="es6-support/es6-module-loader.js"></script>
+    <script src="jspm_packages/traceur.js"></script>
+    <script src="jspm_packages/system.js"></script>
 
 have to be removed and
 
-    <script src="lib/loaders/load-background.js"></script>
+    <script src="lib/loaders/load-SOME_NAME.js"></script>
 
 has to be changed to
 
-    <script src="lib/background.js"></script>
+    <script src="lib/SOME_NAME.js"></script>
 
 ## Enjoy
 
